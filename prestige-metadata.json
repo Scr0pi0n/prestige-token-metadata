@@ -1,0 +1,22 @@
+{
+  "name": "Prestige",
+  "symbol": "PRSTG",
+  "description": "Token communautaire de Prestige Trading — un apprenti trader qui apprend en public. Éducation seulement, aucune promesse de rendement. Version de TEST (devnet Solana).",
+  "image": "https://REMPLACER-PAR-TON-LIEN/logo-prestige-token-carre.png",
+  "external_url": "https://www.instagram.com/prestigetrading.dynasty",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://REMPLACER-PAR-TON-LIEN/logo-prestige-token-carre.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  },
+  "extensions": {
+    "instagram": "https://www.instagram.com/prestigetrading.dynasty",
+    "facebook": "https://www.facebook.com/REMPLACER-PAR-LA-PAGE-PRESTIGE-TRADING",
+    "discord": "https://discord.gg/REMPLACER-PAR-L-INVITATION-PRESTIGE-GAMING"
+  }
+}
